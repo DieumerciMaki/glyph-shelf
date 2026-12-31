@@ -152,4 +152,5 @@ export const records = [
   ["1F6B1","non-potable water","🚱","Symbols","1.0"],
   ["1F61A","kissing face with closed eyes","😚","Smileys & Emotion","0.6"],
   ["1FACF","donkey","🫏","Animals & Nature","15.0"],
+  ["1F346","eggplant","🍆","Food & Drink","0.6"],
 ];
