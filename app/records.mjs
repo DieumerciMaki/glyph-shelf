@@ -115,4 +115,5 @@ export const records = [
   ["1FA71","one-piece swimsuit","🩱","Objects","12.0"],
   ["26D4","no entry","⛔","Symbols","0.6"],
   ["1F60D","smiling face with heart-eyes","😍","Smileys & Emotion","0.6"],
+  ["1F42F","tiger face","🐯","Animals & Nature","0.6"],
 ];
