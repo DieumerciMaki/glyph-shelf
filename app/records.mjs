@@ -136,4 +136,5 @@ export const records = [
   ["1F397 FE0F","reminder ribbon","🎗️","Activities","0.7"],
   ["1F459","bikini","👙","Objects","0.6"],
   ["1F6AD","no smoking","🚭","Symbols","0.6"],
+  ["1F617","kissing face","😗","Smileys & Emotion","1.0"],
 ];
