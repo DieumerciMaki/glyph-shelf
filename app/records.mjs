@@ -91,4 +91,5 @@ export const records = [
   ["1F351","peach","🍑","Food & Drink","0.6"],
   ["1F3D5 FE0F","camping","🏕️","Travel & Places","0.7"],
   ["1F38F","carp streamer","🎏","Activities","0.6"],
+  ["1F457","dress","👗","Objects","0.6"],
 ];
