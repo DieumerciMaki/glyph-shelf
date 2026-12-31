@@ -157,4 +157,5 @@ export const records = [
   ["1F396 FE0F","military medal","🎖️","Activities","0.7"],
   ["1F45B","purse","👛","Objects","0.6"],
   ["1F6B7","no pedestrians","🚷","Symbols","1.0"],
+  ["1F619","kissing face with smiling eyes","😙","Smileys & Emotion","1.0"],
 ];
