@@ -84,4 +84,5 @@ export const records = [
   ["1F5FB","mount fuji","🗻","Travel & Places","0.6"],
   ["1F38E","Japanese dolls","🎎","Activities","0.6"],
   ["1F9E6","socks","🧦","Objects","5.0"],
+  ["1F6C4","baggage claim","🛄","Symbols","1.0"],
 ];
