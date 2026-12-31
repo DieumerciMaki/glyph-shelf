@@ -177,4 +177,5 @@ export const records = [
   ["1F33D","ear of corn","🌽","Food & Drink","0.6"],
   ["1F3D8 FE0F","houses","🏘️","Travel & Places","0.7"],
   ["1F947","1st place medal","🥇","Activities","3.0"],
+  ["1F6CD FE0F","shopping bags","🛍️","Objects","0.7"],
 ];
