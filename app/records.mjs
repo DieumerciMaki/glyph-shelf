@@ -17,4 +17,5 @@ export const records = [
   ["1F604","grinning face with smiling eyes","😄","Smileys & Emotion","0.6"],
   ["1F98D","gorilla","🦍","Animals & Nature","3.0"],
   ["1F349","watermelon","🍉","Food & Drink","0.6"],
+  ["1F30F","globe showing Asia-Australia","🌏","Travel & Places","0.6"],
 ];
