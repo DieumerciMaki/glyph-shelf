@@ -166,4 +166,5 @@ export const records = [
   ["1F4F5","no mobile phones","📵","Symbols","1.0"],
   ["1F972","smiling face with tear","🥲","Smileys & Emotion","13.0"],
   ["1F984","unicorn","🦄","Animals & Nature","1.0"],
+  ["1F955","carrot","🥕","Food & Drink","3.0"],
 ];
