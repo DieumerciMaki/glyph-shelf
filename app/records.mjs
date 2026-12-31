@@ -5,4 +5,5 @@ export const records = [
   ["1F347","grapes","🍇","Food & Drink","0.6"],
   ["1F30D","globe showing Europe-Africa","🌍","Travel & Places","0.7"],
   ["1F383","jack-o-lantern","🎃","Activities","0.6"],
+  ["1F453","glasses","👓","Objects","0.6"],
 ];
