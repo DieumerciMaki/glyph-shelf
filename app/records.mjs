@@ -117,4 +117,5 @@ export const records = [
   ["1F60D","smiling face with heart-eyes","😍","Smileys & Emotion","0.6"],
   ["1F42F","tiger face","🐯","Animals & Nature","0.6"],
   ["1F95D","kiwi fruit","🥝","Food & Drink","3.0"],
+  ["1F3DE FE0F","national park","🏞️","Travel & Places","0.7"],
 ];
