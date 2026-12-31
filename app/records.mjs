@@ -25,4 +25,5 @@ export const records = [
   ["1F9A7","orangutan","🦧","Animals & Nature","12.0"],
   ["1F34A","tangerine","🍊","Food & Drink","0.6"],
   ["1F310","globe with meridians","🌐","Travel & Places","1.0"],
+  ["1F387","sparkler","🎇","Activities","0.6"],
 ];
