@@ -15,6 +15,7 @@ export default function Dashboard() {
  );
  const [points,label,glyph,group,version] = selected;
  const codepoints = points.split(" ").map(point=>"U+"+point).join(" ");
+ const htmlReference = points.split(" ").map(point=>"&#x"+point+";").join("");
  async function copy(value,kind) {
   try{await navigator.clipboard.writeText(value);setNotice(kind+" copied.");}
   catch{setNotice(value);}
@@ -24,7 +25,8 @@ export default function Dashboard() {
       <span className="glyph-large" aria-hidden="true">{glyph}</span>
       <div><h2>{label}</h2><p className="result">{group} · Emoji {version}</p><p className="mono">{codepoints}</p>
       <div className="row" style={{marginTop:12}}><button className="primary" onClick={()=>copy(glyph,"Emoji")}>Copy emoji</button>
-        <button onClick={()=>copy(codepoints,"Code points")}>Copy code points</button></div>
+        <button onClick={()=>copy(codepoints,"Code points")}>Copy code points</button>
+        <button onClick={()=>copy(htmlReference,"HTML reference")}>Copy HTML reference</button></div>
       <p className="result" role="status">{notice || "The glyph style depends on your device."}</p></div>
    </section>
    <section className="panel" aria-labelledby="shelf">
