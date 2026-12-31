@@ -189,4 +189,5 @@ export const records = [
   ["1F61C","winking face with tongue","😜","Smileys & Emotion","0.6"],
   ["1F9AC","bison","🦬","Animals & Nature","13.0"],
   ["1FAD1","bell pepper","🫑","Food & Drink","13.0"],
+  ["1F3E0","house","🏠","Travel & Places","0.6"],
 ];
