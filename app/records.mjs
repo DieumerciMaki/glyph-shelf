@@ -206,4 +206,5 @@ export const records = [
   ["1F3E2","office building","🏢","Travel & Places","0.6"],
   ["26BE","baseball","⚾","Activities","0.6"],
   ["1F45F","running shoe","👟","Objects","0.6"],
+  ["27A1 FE0F","right arrow","➡️","Symbols","0.6"],
 ];
