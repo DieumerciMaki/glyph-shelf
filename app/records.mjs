@@ -49,4 +49,5 @@ export const records = [
   ["1F9ED","compass","🧭","Travel & Places","11.0"],
   ["1F388","balloon","🎈","Activities","0.6"],
   ["1F455","t-shirt","👕","Objects","0.6"],
+  ["1F6BB","restroom","🚻","Symbols","0.6"],
 ];
