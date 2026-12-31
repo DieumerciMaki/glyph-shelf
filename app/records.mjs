@@ -13,4 +13,5 @@ export const records = [
   ["1F30E","globe showing Americas","🌎","Travel & Places","0.7"],
   ["1F384","Christmas tree","🎄","Activities","0.6"],
   ["1F576 FE0F","sunglasses","🕶️","Objects","0.7"],
+  ["1F6AE","litter in bin sign","🚮","Symbols","1.0"],
 ];
