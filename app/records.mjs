@@ -27,4 +27,5 @@ export const records = [
   ["1F310","globe with meridians","🌐","Travel & Places","1.0"],
   ["1F387","sparkler","🎇","Activities","0.6"],
   ["1F97C","lab coat","🥼","Objects","11.0"],
+  ["267F","wheelchair symbol","♿","Symbols","0.6"],
 ];
