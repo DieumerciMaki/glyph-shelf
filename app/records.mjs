@@ -164,4 +164,5 @@ export const records = [
   ["1F3C6","trophy","🏆","Activities","0.6"],
   ["1F45C","handbag","👜","Objects","0.6"],
   ["1F4F5","no mobile phones","📵","Symbols","1.0"],
+  ["1F972","smiling face with tear","🥲","Smileys & Emotion","13.0"],
 ];
