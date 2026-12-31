@@ -34,4 +34,5 @@ export const records = [
   ["1F5FA FE0F","world map","🗺️","Travel & Places","0.7"],
   ["1F9E8","firecracker","🧨","Activities","11.0"],
   ["1F9BA","safety vest","🦺","Objects","12.0"],
+  ["1F6B9","men’s room","🚹","Symbols","0.6"],
 ];
