@@ -16,4 +16,5 @@ export const records = [
   ["1F6AE","litter in bin sign","🚮","Symbols","1.0"],
   ["1F604","grinning face with smiling eyes","😄","Smileys & Emotion","0.6"],
   ["1F98D","gorilla","🦍","Animals & Nature","3.0"],
+  ["1F349","watermelon","🍉","Food & Drink","0.6"],
 ];
