@@ -20,4 +20,5 @@ export const records = [
   ["1F30F","globe showing Asia-Australia","🌏","Travel & Places","0.6"],
   ["1F386","fireworks","🎆","Activities","0.6"],
   ["1F97D","goggles","🥽","Objects","11.0"],
+  ["1F6B0","potable water","🚰","Symbols","1.0"],
 ];
