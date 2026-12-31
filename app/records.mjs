@@ -106,4 +106,5 @@ export const records = [
   ["1F3DC FE0F","desert","🏜️","Travel & Places","0.7"],
   ["1F391","moon viewing ceremony","🎑","Activities","0.6"],
   ["1F97B","sari","🥻","Objects","12.0"],
+  ["1F6B8","children crossing","🚸","Symbols","1.0"],
 ];
