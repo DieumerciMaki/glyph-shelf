@@ -143,4 +143,5 @@ export const records = [
   ["1F39F FE0F","admission tickets","🎟️","Activities","0.7"],
   ["1F45A","woman’s clothes","👚","Objects","0.6"],
   ["1F6AF","no littering","🚯","Symbols","1.0"],
+  ["263A FE0F","smiling face","☺️","Smileys & Emotion","0.6"],
 ];
