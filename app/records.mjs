@@ -71,4 +71,5 @@ export const records = [
   ["1F38B","tanabata tree","🎋","Activities","0.6"],
   ["1F9E4","gloves","🧤","Objects","5.0"],
   ["1F6C2","passport control","🛂","Symbols","1.0"],
+  ["1FAE0","melting face","🫠","Smileys & Emotion","14.0"],
 ];
