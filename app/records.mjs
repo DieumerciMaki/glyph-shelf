@@ -40,4 +40,5 @@ export const records = [
   ["1F34B 200D 1F7E9","lime","🍋‍🟩","Food & Drink","15.1"],
   ["1F5FE","map of Japan","🗾","Travel & Places","0.6"],
   ["2728","sparkles","✨","Activities","0.6"],
+  ["1F454","necktie","👔","Objects","0.6"],
 ];
