@@ -8,4 +8,5 @@ export const records = [
   ["1F453","glasses","👓","Objects","0.6"],
   ["1F3E7","ATM sign","🏧","Symbols","0.6"],
   ["1F603","grinning face with big eyes","😃","Smileys & Emotion","0.6"],
+  ["1F412","monkey","🐒","Animals & Nature","0.6"],
 ];
