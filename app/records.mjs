@@ -36,4 +36,5 @@ export const records = [
   ["1F9BA","safety vest","🦺","Objects","12.0"],
   ["1F6B9","men’s room","🚹","Symbols","0.6"],
   ["1F605","grinning face with sweat","😅","Smileys & Emotion","0.6"],
+  ["1F415","dog","🐕","Animals & Nature","0.7"],
 ];
