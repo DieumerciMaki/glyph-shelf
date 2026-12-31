@@ -43,4 +43,5 @@ export const records = [
   ["1F454","necktie","👔","Objects","0.6"],
   ["1F6BA","women’s room","🚺","Symbols","0.6"],
   ["1F923","rolling on the floor laughing","🤣","Smileys & Emotion","3.0"],
+  ["1F91A","raised back of hand","🤚","People & Body","3.0"],
 ];
