@@ -99,4 +99,5 @@ export const records = [
   ["1F3D6 FE0F","beach with umbrella","🏖️","Travel & Places","0.7"],
   ["1F390","wind chime","🎐","Activities","0.6"],
   ["1F458","kimono","👘","Objects","0.6"],
+  ["26A0 FE0F","warning","⚠️","Symbols","0.6"],
 ];
