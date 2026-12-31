@@ -194,4 +194,5 @@ export const records = [
   ["1FA74","thong sandal","🩴","Objects","13.0"],
   ["2B06 FE0F","up arrow","⬆️","Symbols","0.6"],
   ["1F92A","zany face","🤪","Smileys & Emotion","5.0"],
+  ["1F42E","cow face","🐮","Animals & Nature","0.6"],
 ];
