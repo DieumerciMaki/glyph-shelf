@@ -42,4 +42,5 @@ export const records = [
   ["2728","sparkles","✨","Activities","0.6"],
   ["1F454","necktie","👔","Objects","0.6"],
   ["1F6BA","women’s room","🚺","Symbols","0.6"],
+  ["1F923","rolling on the floor laughing","🤣","Smileys & Emotion","3.0"],
 ];
