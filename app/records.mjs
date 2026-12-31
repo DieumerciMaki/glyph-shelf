@@ -122,4 +122,5 @@ export const records = [
   ["1FA72","briefs","🩲","Objects","12.0"],
   ["1F6AB","prohibited","🚫","Symbols","0.6"],
   ["1F929","star-struck","🤩","Smileys & Emotion","5.0"],
+  ["1F405","tiger","🐅","Animals & Nature","1.0"],
 ];
