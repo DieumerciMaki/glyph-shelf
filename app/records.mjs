@@ -70,4 +70,5 @@ export const records = [
   ["1F6D8","landslide","🛘","Travel & Places","17.0"],
   ["1F38B","tanabata tree","🎋","Activities","0.6"],
   ["1F9E4","gloves","🧤","Objects","5.0"],
+  ["1F6C2","passport control","🛂","Symbols","1.0"],
 ];
