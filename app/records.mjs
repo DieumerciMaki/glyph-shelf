@@ -75,4 +75,5 @@ export const records = [
   ["1F98A","fox","🦊","Animals & Nature","3.0"],
   ["1F34F","green apple","🍏","Food & Drink","0.6"],
   ["1F30B","volcano","🌋","Travel & Places","0.6"],
+  ["1F38D","pine decoration","🎍","Activities","0.6"],
 ];
