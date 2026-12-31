@@ -4,9 +4,9 @@ export default function Home() {
   <a className="skip" href="#workspace">Skip to tool</a>
   <header className="shell masthead"><strong>Glyph Shelf</strong><span>Unicode emoji browser</span></header>
   <main className="shell" id="workspace">
-   <section className="intro"><h1>Find the right glyph.</h1><p>Search Unicode emoji by name, category or code point. Inspect the exact sequence and copy the character you meant to use.</p></section>
+   <section className="intro"><h1>Emoji and code points</h1><p>Find a Unicode emoji and copy the character, code points or HTML reference.</p></section>
    <Dashboard />
   </main>
-  <footer className="shell"><span>Glyph Shelf</span><a href="https://www.unicode.org/Public/emoji/latest/emoji-test.txt">Unicode Emoji 18.0 ↗</a></footer>
+  <footer className="shell"><span>Glyph Shelf</span><a href="https://www.unicode.org/Public/emoji/latest/emoji-test.txt">Unicode Emoji 18.0</a></footer>
  </>;
 }

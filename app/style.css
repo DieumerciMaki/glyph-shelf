@@ -54,3 +54,25 @@ footer { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10
 .glyph-grid { grid-template-columns: repeat(auto-fill,minmax(min(100%,130px),1fr)); }
 .glyph-grid button { text-align: center; }
 .glyph-grid button > span { font-size: 2rem; }
+
+.intro { padding-block: clamp(24px, 4vw, 48px) 22px; }
+.intro h1 { font-size: clamp(2rem, 4.5vw, 4rem); letter-spacing: -.045em; overflow-wrap: break-word; }
+.intro p { margin-top: 8px; }
+.workbench { display: grid; grid-template-columns: minmax(0, 1fr); gap: 20px; align-items: start; }
+.workbench > .panel { min-width: 0; margin: 0; }
+@media(min-width:960px) {
+  .workbench { grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); }
+}
+
+:root { --bg:#f0f5f8; }
+.glyph-current { grid-template-columns: minmax(0,1fr); }
+.glyph-large { justify-self: start; min-inline-size: 1.55em; }
+.glyph-grid { grid-template-columns: repeat(auto-fill,minmax(min(100%,110px),1fr)); }
+@media(min-width:960px) {
+  .workbench { grid-template-columns: minmax(0, .85fr) minmax(0, 1.65fr); }
+  .glyph-current { position: sticky; top: 16px; }
+}
+@media(prefers-reduced-motion:no-preference) {
+  .glyph-change { animation: glyph-settle 140ms cubic-bezier(.22,.65,.38,1) both; }
+  @keyframes glyph-settle { from { opacity:.5; transform:translateY(3px) scale(.97); } to { opacity:1; transform:none; } }
+}
